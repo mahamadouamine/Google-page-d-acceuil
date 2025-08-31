@@ -1,0 +1,260 @@
+.bloc1 {
+
+    align-content: center;
+    display: flex;
+    color: white;
+    gap: 20px;
+    padding: 0px 18px;
+}
+
+.bloc2 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    outline: none;
+    border: none;
+    color: rgb(42, 17, 17);
+    padding: 0px 18px;
+
+}
+
+
+
+.line {
+    border: none;
+    border-top: 0.5px solid #555454;
+    margin: auto;
+    border: none;
+    outline: none;
+
+}
+
+.barre {
+    position: relative;
+    display: inline-block;
+}
+
+.barre .G {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-weight: bold;
+    color: white;
+}
+
+.barre input {
+    padding-left: 30px;
+    height: 35px;
+    border-radius: 20px;
+    border: none;
+    font-size: 16px;
+    width: 137em;
+    background-color: #282828;
+}
+
+img {
+    width: 30px;
+    height: 30px;
+    padding: 16px 0px;
+}
+
+.fa-solid {
+    color: white;
+    padding: 23px 0px;
+}
+
+.mail {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    color: aliceblue;
+    text-align: end;
+
+    gap: 1em;
+}
+
+.points {
+    padding: 0em 0em;
+}
+
+
+.M {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #03897B;
+    border-radius: 50%;
+    height: 40px;
+    width: 40px;
+    font-size: 20px;
+
+}
+
+.fa-solid:hover {
+    text-decoration: underline;
+
+}
+
+.gride {
+    color: white !important;
+}
+
+body {
+    background-color: #3C3C3C;
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+}
+
+
+
+
+h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 400;
+    color: white;
+    font-size: 100px;
+    cursor: default;
+}
+
+
+
+
+.barre-de-recherche {
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 50px;
+    padding: 8px 15px;
+    height: 2em;
+    width: 700px;
+    margin: auto;
+
+
+
+}
+
+
+
+.barre-de-recherche input {
+    border: none;
+    outline: none;
+    flex: 1;
+    font-size: 16px;
+    padding: 8px 10px;
+    color: rgb(6, 1, 1);
+}
+
+
+
+.icone-de-droite {
+    display: flex;
+    gap: 12px;
+    margin-left: 10px;
+
+}
+
+.icone-de-gauche {
+    width: 15px;
+    width: 2em;
+    height: 2em;
+}
+
+
+
+
+.icone-de-droite img {
+    width: 22px;
+    height: 19px;
+    cursor: pointer;
+}
+
+
+
+
+
+.la-ligne-des-applications-recentes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 80px;
+    padding: 20px;
+    cursor: grabbing;
+}
+
+
+
+.element {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background-color: #454746;
+    transition: background 0.3s;
+}
+
+
+
+
+.element:hover {
+    background-color: #5a5c5b;
+}
+
+
+
+
+
+.element img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+
+
+
+
+.elementP {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+
+
+.texteBlanc {
+    color: white;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.footer {
+    background-color: aliceblue;
+
+}
+
+.bouton {
+    position: absolute;
+    bottom: 30px;
+    right: 0;
+    border: none;
+    outline: none;
+    border-radius: 50px;
+    background-color: #014A78;
+}
+
+.foot {
+    display: flex;
+    align-items: center;
+}
+
+.pencile {
+    color: white;
+    height: 15px;
+}
